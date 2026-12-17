@@ -2,7 +2,7 @@
 
 Each version of Top & Tail, newest first. The stores update the extension automatically, a few days apart from one another.
 
-## 1.0.0 (not released yet)
+## 1.0.0 (18 December 2026)
 
 The first release, for Chrome, Firefox (desktop and Android) and Edge.
 
@@ -15,5 +15,6 @@ The first release, for Chrome, Firefox (desktop and Android) and Edge.
 - Say what was skipped, with **Play it** to watch it after all, or turn the rule off for one video.
 - Backup and restore of every channel to a file.
 - Works on YouTube's mobile site, for Firefox for Android.
+- Asks first: a short notice says what it reads and keeps, and it does nothing on YouTube until you agree.
 - In English, German, Spanish, French, Japanese and Brazilian Portuguese.
 - **Report a problem** in the popup: details to paste into a report, which never say which video or channel it is.
