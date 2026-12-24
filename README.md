@@ -4,6 +4,12 @@ Top & Tail is a browser extension for Chrome, Firefox and Edge. It skips each Yo
 
 This repository is where to report problems, ask questions and follow changes. The extension's code isn't here, so there's nothing to fork or send pull requests to.
 
+## Install
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/lmcjkimncbpdicgghnplimpdapidifle) for Chrome
+- [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/top-and-tail/) for Firefox, also on Android
+- [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pjehkekbgcmihajldnlfcniekkedlhgm) for Edge
+
 ## Report a problem
 
 1. Open the extension's popup on the tab where the problem happens, and click **Report a problem** at the bottom.
