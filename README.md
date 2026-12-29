@@ -2,6 +2,8 @@
 
 Top & Tail is a browser extension for Chrome, Firefox and Edge. It skips each YouTube channel's intro and outro, and can set the channel's speed and volume. You set this once per channel, and every new video from it follows.
 
+![Demo: a channel is added once in the popup, with a 20-second outro and a 6-second intro. Its next videos then skip both on their own: 52 seconds skipped with no clicks.](images/demo-clip.gif)
+
 This repository is where to report problems, ask questions and follow changes. The extension's code isn't here, so there's nothing to fork or send pull requests to.
 
 ## Install
